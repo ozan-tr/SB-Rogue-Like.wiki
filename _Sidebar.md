@@ -8,6 +8,7 @@
 * [Alp Ege Kurtuluş](alp-ege-kurtuluş)
 * [Neslihan Beyaz](neslihan-beyaz)
 * [Ozan Erdal](ozan-erdal)
+* [Tamar Sefer](tamar-sefer)
 
 </blockquote></details>
 
