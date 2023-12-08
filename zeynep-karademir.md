@@ -1,6 +1,6 @@
 # Ozan Gürleyen
 
-![] https://github.com/ozan-tr/SB-Rogue-Like/blob/master/assets/img/characters/ZeynepKarademir/0.png?raw=true
+![](https://github.com/ozan-tr/SB-Rogue-Like/blob/master/assets/img/characters/ZeynepKarademir/0.png?raw=true)
 
 ## Description
 
