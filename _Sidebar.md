@@ -3,11 +3,11 @@
 
 <details><summary> Characters </summary><blockquote>
 
-* [Ozan Gürleyen]()
-* [Zeynep Karademir]()
-* [Alp Ege Kurtuluş]()
-* [Neslihan Beyaz]()
-* [Ozan Erdal]()
+* [Ozan Gürleyen](wiki#ozan-gürleyen)
+* [Zeynep Karademir](wiki#zeynep-karademir)
+* [Alp Ege Kurtuluş](wiki#alp-ege-kurtulus)
+* [Neslihan Beyaz](wiki#neslihan-beyaz)
+* [Ozan Erdal](wiki#ozan-erdal)
 
 </blockquote></details>
 
