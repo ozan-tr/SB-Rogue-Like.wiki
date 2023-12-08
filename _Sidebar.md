@@ -5,7 +5,7 @@
 
 * [Ozan Gürleyen](ozan-gürleyen)
 * [Zeynep Karademir](zeynep-karademir)
-* [Alp Ege Kurtuluş](alp-ege-kurtulus)
+* [Alp Ege Kurtuluş](alp-ege-kurtuluş)
 * [Neslihan Beyaz](neslihan-beyaz)
 * [Ozan Erdal](ozan-erdal)
 
