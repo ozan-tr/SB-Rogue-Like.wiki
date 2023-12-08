@@ -3,17 +3,17 @@
 
 <details><summary> Characters </summary><blockquote>
 
-* [Ozan Gürleyen](wiki#ozan-gürleyen)
-* [Zeynep Karademir](wiki#zeynep-karademir)
-* [Alp Ege Kurtuluş](wiki#alp-ege-kurtulus)
-* [Neslihan Beyaz](wiki#neslihan-beyaz)
-* [Ozan Erdal](wiki#ozan-erdal)
+* [Ozan Gürleyen](ozan-gürleyen)
+* [Zeynep Karademir](zeynep-karademir)
+* [Alp Ege Kurtuluş](alp-ege-kurtulus)
+* [Neslihan Beyaz](neslihan-beyaz)
+* [Ozan Erdal](ozan-erdal)
 
 </blockquote></details>
 
 <details><summary> Maps </summary><blockquote>
 
-* [Bio Lab]()
+* [Bio Lab](bio-lab)
 
 </blockquote></details>
 
@@ -21,10 +21,10 @@
 
 <details><summary> Active </summary><blockquote>
 
-* [BBB]()
-* [Raket]()
-* [Bıyıque]()
-* [Production Orale]()
+* [BBB](bbb)
+* [Raket](raket)
+* [Bıyıque](biyique)
+* [Production Orale](production-orale)
 
 </blockquote></details>
 
@@ -40,31 +40,31 @@
 
 <details><summary> Tier 0 </summary><blockquote>
 
-* [Book Bat]()
+* [Book Bat](book-bat)
 
 </blockquote></details>
 
 <details><summary> Tier 1 </summary><blockquote>
 
-* [Student 1]()
+* [Student 1](student-1)
 
 </blockquote></details>
 
 <details><summary> Tier2 </summary><blockquote>
 
-* [Student 2]()
+* [Student 2](student-2)
 
 </blockquote></details>
 
 <details><summary> Tier 3 </summary><blockquote>
 
-* [Student 3]()
+* [Student 3](student-3)
 
 </blockquote></details>
 
 <details><summary> Special </summary><blockquote>
 
-* [L'Oignon]()
+* [L'Oignon](l-oignon)
 
 </blockquote></details>
 
@@ -80,9 +80,9 @@
 
 <details><summary> Game Mechanics </summary><blockquote>
 
-* [Chests]()
-* [XP]()
-* [Mob Categorization]()
+* [Chests](chests)
+* [XP](xp)
+* [Mob Categorization](mob-categorization)
 
 </blockquote></details>
 
