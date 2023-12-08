@@ -1,1 +1,1 @@
-<img style="text-align: center;" src="https://github.com/ozan-tr/SB-Rogue-Like/tree/master/assets/img/characters/OzanGurleyen/0.png">
+<img style="text-align: center;" src="https://github.com/ozan-tr/SB-Rogue-Like/blob/master/assets/img/characters/OzanGurleyen/0.png?raw=true">
