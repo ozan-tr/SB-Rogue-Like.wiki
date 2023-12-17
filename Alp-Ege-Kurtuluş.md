@@ -6,13 +6,13 @@ lefisheauchocolat nırınnırınıınırıııııınırırınınııııı
 
 ## Description
 
-Once an ordinary student at an ordinary high school, Alp Ege changed after being exposed to extreme doses of Aluminum Oxide over sleepless nights at the lab. Now he only has one goal: perfecting his power tool skills.
+Once an ordinary student at an ordinary high school, Alp Ege changed after being exposed to extreme doses of Aluminum Oxide over sleepless nights at the lab. Now he only has one goal: Perfecting his power tool skills.
 
 ## Starting Weapon
 
 |icon|name|
 |-----|--------|
-| ![bbb](https://github.com/ozan-tr/SB-Rogue-Like/blob/master/assets/img/weapons/BBB.png?raw=true) | Dremel |
+| ![bbb](https://github.com/ozan-tr/SB-Rogue-Like/blob/master/assets/img/weapons/Dremel.png?raw=true) | Dremel |
 
 ## Stats
 
