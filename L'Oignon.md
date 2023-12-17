@@ -6,4 +6,5 @@ Occupe-toi de tes oignons !
 |Damage:|9999|
 |---|--|
 
-(We don't know what it does either. But hell, it sure looks intimidating.)
+## Trivia
+* We don't know what it does either. But hell, it sure looks intimidating.
