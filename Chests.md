@@ -2,4 +2,4 @@
 
 (ozan-tr'nin mekaniği bana açıklamasını bekliyorum)
 
-![bruh](https://github.com/ozan-tr/SB-Rogue-Like/blob/master/assets/img/drops/Chest.png)
+![buraya yazmak ne yapıyor acaba](https://github.com/ozan-tr/SB-Rogue-Like/blob/master/assets/img/drops/Chest.png)
