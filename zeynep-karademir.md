@@ -1,11 +1,11 @@
-# Ozan Gürleyen
+# Zeynep Karademir
 
 ![](https://github.com/ozan-tr/SB-Rogue-Like/blob/master/assets/img/characters/ZeynepKarademir/0.png?raw=true)
 
 ## Description
 
-dummy
-!https://dontstarve.fandom.com/wiki/Willow
+dummy\
+[bence komikti](https://dontstarve.fandom.com/wiki/Willow)
 
 ## Starting Weapon
 
