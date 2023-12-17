@@ -24,3 +24,6 @@ Once an ordinary student at an ordinary high school, Alp Ege changed after being
             pickupRange: 50,
             critChance: 0.1,
             critDamage: 0.5,
+
+## Trivia
+* Doesn't know how to format a wiki.
