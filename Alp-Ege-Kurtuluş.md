@@ -12,7 +12,7 @@ Once an ordinary student at an ordinary high school, Alp Ege changed after being
 
 |icon|name|
 |-----|--------|
-| ![bbb](https://github.com/ozan-tr/SB-Rogue-Like/blob/master/assets/img/weapons/Dremel.png?raw=true) | Dremel |
+| ![Dremel](https://github.com/ozan-tr/SB-Rogue-Like/blob/master/assets/img/weapons/Dremel.png?raw=true) | Dremel |
 
 ## Stats
 
