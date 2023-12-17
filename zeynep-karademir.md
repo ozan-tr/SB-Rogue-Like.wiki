@@ -5,7 +5,7 @@
 ## Description
 
 dummy
-https://dontstarve.fandom.com/wiki/Willow
+!https://dontstarve.fandom.com/wiki/Willow
 
 ## Starting Weapon
 
