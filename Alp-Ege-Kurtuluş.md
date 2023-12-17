@@ -26,4 +26,4 @@ Once an ordinary student at an ordinary high school, Alp Ege changed after being
             critDamage: 0.5,
 
 ## Trivia
-* Doesn't know how to format a wiki.
+* He doesn't know how to format a wiki.
