@@ -1,3 +1,3 @@
-Coming soon!
+# Coming soon!
 
-(ozan-tr'nin bana açıklamasını bekliyorum)
+(ozan-tr'nin mekaniği bana açıklamasını bekliyorum)
