@@ -27,4 +27,4 @@ Once an ordinary student at an ordinary high school, Alp Ege changed after being
 
 ## Trivia
 * He doesn't know how to format a wiki.
-* Can be summoned by talking about bicycles.
+* Can be summoned irl by talking about bicycles.
