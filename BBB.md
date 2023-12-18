@@ -6,3 +6,5 @@
 * Increases in numbers AND size
 * Chonky
 
+|Damage:|xx|
+|-------|--|
